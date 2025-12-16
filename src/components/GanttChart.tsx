@@ -1,7 +1,10 @@
 import React, { useEffect, useRef } from 'react';
 // @ts-ignore
 import Gantt from 'frappe-gantt';
-import 'frappe-gantt/dist/frappe-gantt.css';
+// import 'frappe-gantt/dist/frappe-gantt.css';
+
+
+import "../frappe-gantt.css";
 
 export interface Task {
     id: string;
